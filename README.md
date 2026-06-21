@@ -53,7 +53,7 @@ Full step-by-step setup instructions (including Firestore security rules and fre
 ## Screenshots
 
 ![Billing screen](screenshots/BILLING.png)
-![Reports screen](screenshots/Reports.png)
+![Reports screen](screenshots/REPORTS.png)
 ![Inventory screen](screenshots/INVENTORY.png)
 ![Log screen](screenshots/LOG.png)
 
