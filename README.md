@@ -2,7 +2,7 @@
 
 A real-time, cloud-synced point-of-sale and business management web app built for a small family-run bakery. Deployed and actively used in production for daily billing, inventory tracking, and financial reporting.
 
-**🔗 Live Demo:** [Add your Netlify link here]
+
 
 ---
 
@@ -52,12 +52,11 @@ Full step-by-step setup instructions (including Firestore security rules and fre
 
 ## Screenshots
 
-*(Add 2–3 screenshots here: the billing screen, the reports/category breakdown, and the inventory view — these matter a lot for a portfolio repo. Take them from your live site and drop the image files into a `/screenshots` folder, then reference them like:)*
+![Billing screen](screenshots/BILLING.png)
+![Reports screen](screenshots/Reports.png)
+![Inventory screen](screenshots/INVENTORY.png)
+![Log screen](screenshots/LOG.png)
 
-```md
-![Billing screen](./screenshots/billing.png)
-![Reports screen](./screenshots/reports.png)
-```
 
 ## Future Improvements
 
